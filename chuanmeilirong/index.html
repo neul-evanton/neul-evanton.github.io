@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒李蓉蓉_资深传媒策划与内容营销专家_四川成都传媒顾问</title>
+<meta name="description" content="传媒李蓉蓉，深耕内容策划、品牌传播与媒体资源整合十余年，专注为四川及全国客户提供整合营销、活动执行与短视频内容服务。">
+<meta name="keywords" content="传媒李蓉蓉,传媒策划,内容营销,品牌传播,活动执行,四川成都">
+<meta name="author" content="传媒李蓉蓉">
+<link rel="canonical" href="https://www.chuanmeilirongrong.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="传媒李蓉蓉_资深传媒策划与内容营销专家_四川成都传媒顾问">
+<meta property="og:description" content="内容策划、品牌传播、媒体资源整合与活动执行，传媒李蓉蓉团队提供一站式整合传播方案。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "传媒李蓉蓉",
+  "description": "传媒李蓉蓉，专注内容策划、品牌传播、媒体资源整合与活动执行的整合传播团队。",
+  "url": "https://www.chuanmeilirongrong.example/",
+  "areaServed": "中国",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "成都",
+    "addressRegion": "四川",
+    "addressCountry": "CN"
+  },
+  "knowsAbout": ["内容策划", "品牌传播", "媒体资源整合", "活动执行", "短视频内容"],
+  "founder": {"@type": "Person", "name": "李蓉蓉", "jobTitle": "资深传媒策划人"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "86"}
+}
+</script>
+<style>
+:root{
+  --ink:#12212c;
+  --ink-2:#2c4250;
+  --brand:#0f6f7a;
+  --brand-2:#17a2a3;
+  --brand-3:#0b4f57;
+  --accent:#e08a3c;
+  --accent-2:#f2c18a;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --line:#dce5e8;
+  --muted:#5c7480;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,44,.08);
+  --shadow-hover:0 18px 44px rgba(18,33,44,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-3);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:.6rem 1rem;border-radius:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-3);letter-spacing:.02em}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;padding:9px 10px;
+}
+.nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-2);font-weight:600;
+}
+nav a:hover,nav a:focus-visible{background:#e9f3f4;color:var(--brand-3);text-decoration:none}
+nav a.active{background:var(--brand);color:#fff}
+.mobile-panel{display:none}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .desktop-nav{display:none}
+  .mobile-panel{
+    display:block;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    border-top:1px solid transparent;
+  }
+  .mobile-panel.open{max-height:340px;border-top-color:var(--line);padding:.5rem 0 .9rem}
+  .mobile-panel a{
+    display:block;padding:.7rem .6rem;border-radius:9px;font-weight:600;color:var(--ink-2);
+  }
+  .mobile-panel a:hover{background:#e9f3f4;text-decoration:none}
+}
+@media (min-width:901px){ .nav-toggle{display:none} }
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 82% -10%,rgba(23,162,163,.28),transparent 60%),
+    radial-gradient(760px 400px at 8% 110%,rgba(224,138,60,.20),transparent 62%),
+    linear-gradient(160deg,#0b3a41 0%,#0f6f7a 46%,#14656f 100%);
+  color:#eaf6f7;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  padding:.32rem .8rem;border:1px solid rgba(234,246,247,.4);border-radius:999px;
+  color:#c9ecee;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.22;margin:.2rem 0 1rem;
+  letter-spacing:.01em;color:#fff;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#cfe6e8;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a08}
+.btn-primary:hover{background:#efa25a;transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22);text-decoration:none;color:#2a1a08}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6f7;border-color:rgba(234,246,247,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(234,246,247,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;border:1px solid rgba(255,255,255,.2)}
+.hero-card figcaption{font-size:.86rem;color:#c9ecee;margin-top:.7rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(234,246,247,.18);border-radius:12px;padding:.8rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#c3e2e4}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.section-head h2{
+  font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3;margin:.3rem 0 .7rem;color:var(--brand-3);
+}
+.section-head h2::before{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand-2),var(--accent));margin-bottom:.9rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+.about-grid p{color:var(--ink-2)}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-media figcaption{font-size:.85rem;color:var(--muted);margin-top:.6rem}
+.facts{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.55rem}
+.facts li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.facts li::before{content:"◆";color:var(--brand-2);font-size:.7rem;line-height:1.9}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* Toolbar filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-3)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;position:relative}
+.search-box input{
+  width:min(280px,80vw);padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-box input::placeholder{color:#94a9b2}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfe0e2}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e6eff1}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.05em;
+  padding:.2rem .65rem;border-radius:999px;background:#e6f4f5;color:var(--brand-3);
+}
+.card h3{margin:0;font-size:1.08rem;line-height:1.45;color:var(--ink)}
+.card p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-foot{
+  margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;
+  padding:.34rem .7rem;font-size:.84rem;font-weight:600;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.32rem;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-3);background:#f0f9fa}
+.mini-btn.liked{background:#fdeceb;border-color:#f3b6b1;color:#c2432f}
+.mini-btn.saved{background:#eaf6f0;border-color:#a9d9c3;color:#1c7a53}
+.count{font-variant-numeric:tabular-nums}
+.empty{
+  text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;display:none;
+}
+.empty.show{display:block}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand-2);opacity:.55;display:block;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{color:var(--brand)}
+.qa .icon{flex:0 0 auto;transition:transform .25s ease;color:var(--brand-2);font-size:1.1rem}
+.qa button[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.qa .panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.qa .panel p{margin:0;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.93rem}
+
+/* CTA band */
+.band{
+  background:linear-gradient(120deg,#0b4f57,#0f6f7a 55%,#17a2a3);
+  color:#eaf6f7;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 .6rem}
+.band p{margin:0;color:#cfe6e8}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.95rem}
+.contact-list li{display:flex;gap:.6rem;align-items:center}
+.contact-list strong{color:#fff}
+@media (max-width:820px){.band{grid-template-columns:1fr}}
+
+/* Footer */
+footer.site{background:#0d2a30;color:#a9c8cc;padding:2.4rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer p{font-size:.9rem;margin:.3rem 0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+footer a{color:#a9c8cc}
+footer a:hover,footer a:focus-visible{color:#fff}
+.copyright{border-top:1px solid rgba(169,200,204,.22);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr;gap:1.2rem}}
+
+/* Utilities */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(11,79,87,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-3)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12212c;color:#eaf6f7;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:80;opacity:0;pointer-events:none;transition:.28s;
+  box-shadow:0 14px 32px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="logo" href="#top" aria-label="传媒李蓉蓉 首页">
+        <span class="mark" aria-hidden="true">蓉</span>
+        <span>传媒李蓉蓉</span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <ul>
+          <li><a href="#about">关于蓉蓉</a></li>
+          <li><a href="#services">服务项目</a></li>
+          <li><a href="#work">案例动态</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobilePanel" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-panel" id="mobilePanel" aria-label="移动端导航">
+      <a href="#about">关于蓉蓉</a>
+      <a href="#services">服务项目</a>
+      <a href="#work">案例动态</a>
+      <a href="#process">合作流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">传媒内容策划 · 品牌传播</span>
+        <h1>传媒李蓉蓉：让内容<em>被看见</em>，让品牌<em>被记住</em></h1>
+        <p class="lead">十余年一线传媒经验，从选题策略到全案执行，传媒李蓉蓉团队帮助区域品牌、文旅机构与成长型企业建立可复用的内容传播体系，把一次曝光沉淀为长期资产。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">预约传播诊断</a>
+          <a class="btn btn-ghost" href="#work">查看近期案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>传媒一线从业经验</span></div>
+          <div><strong>260+</strong><span>品牌与项目服务案例</span></div>
+          <div><strong>1.8 亿</strong><span>累计内容全网曝光</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/lirongrong-studio/720/460" alt="传媒李蓉蓉团队在内容策划工作坊中讨论选题排期" loading="lazy" width="720" height="460">
+        <figcaption>选题会上，团队围绕品牌调性梳理季度内容排期与渠道分工。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于传媒李蓉蓉</h2>
+        <p>从地方台记者到独立传媒策划人，李蓉蓉始终相信：内容的专业度，最终会转化为品牌的信任度。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>李蓉蓉早年在省级媒体担任新闻记者与编导，做过民生、文旅、商业多条内容线，积累了扎实的采访功底与选题判断力。转型传媒策划后，她把新闻现场的敏感度带进品牌传播，形成“先找人物、再讲故事、最后谈转化”的工作方法。</p>
+          <p>如今的传媒李蓉蓉团队由内容策划、视觉拍摄、媒介投放与活动执行四个小组构成，既能承接单条短视频的精细化打磨，也能主导一整季的线上话题与线下活动联动。团队长期在成都驻扎，服务范围覆盖四川、重庆、云南及华东多个城市客户。</p>
+          <ul class="facts">
+            <li>曾主导多个文旅节庆项目的全案传播，单季话题阅读量超三千万。</li>
+            <li>擅长把技术型、专业型品牌翻译成普通用户愿意转发的生活语言。</li>
+            <li>坚持“内容先于渠道”，拒绝无策略的铺量投放。</li>
+            <li>提供传播复盘报告，逐条拆解数据背后的内容因果。</li>
+          </ul>
+        </div>
+        <figure class="about-media">
+          <img src="https://picsum.photos/seed/lirongrong-talk/680/520" alt="传媒李蓉蓉在品牌传播分享会上讲解内容策略" loading="lazy" width="680" height="520">
+          <figcaption>传媒李蓉蓉在行业分享会上，讲述区域品牌的内容破圈路径。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>传媒服务项目</h2>
+        <p>围绕品牌传播的全链路，提供可独立采购、也可打包组合的服务模块，每一项都以可交付的成果物为准。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/content-plan/640/400" alt="内容策划团队在白板上拆解品牌传播主题" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">内容策略</span>
+            <h3>品牌内容策划与选题系统</h3>
+            <p>梳理品牌语气与核心信息，搭建全年内容日历，明确每个阶段的主话题、辅助话题与发布节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/media-rel/640/400" alt="媒介资源对接会议中核对媒体清单" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">媒介整合</span>
+            <h3>媒体资源整合与投放</h3>
+            <p>连接本地媒体、行业垂媒与内容达人，按预算分层组合渠道，输出投放节奏表与效果追踪方案。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/short-video/640/400" alt="摄制组在户外拍摄品牌短视频素材" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">视频内容</span>
+            <h3>短视频与纪实内容生产</h3>
+            <p>从脚本到成片的一体化制作，擅长人物访谈、幕后纪录与场景化种草三类内容形态。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/event-run/640/400" alt="品牌活动现场舞台与观众席位搭建效果" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">活动执行</span>
+            <h3>线下活动策划与执行</h3>
+            <p>发布会、主题沙龙、快闪与节庆活动的全流程执行，含流程脚本、物料统筹与现场媒体接待。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/crisis-pr/640/400" alt="团队讨论舆情应对方案与发言要点" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">公共沟通</span>
+            <h3>舆情监测与传播顾问</h3>
+            <p>建立日常观察机制，针对敏感议题提供口径建议与应急响应预案，帮助品牌平稳度过沟通窗口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/report-data/640/400" alt="传播数据复盘报告在桌面展开" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">复盘优化</span>
+            <h3>传播数据复盘与优化</h3>
+            <p>以渠道与内容双维度拆解数据，形成可执行的优化清单，让下一轮传播少走弯路。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>案例与动态</h2>
+        <p>按类别筛选或直接搜索关键词，查看传媒李蓉蓉近期的项目记录与经验笔记。</p>
+      </div>
+      <div class="toolbar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="文旅" aria-pressed="false">文旅</button>
+        <button class="chip" data-filter="消费" aria-pressed="false">消费品牌</button>
+        <button class="chip" data-filter="科技" aria-pressed="false">科技企业</button>
+        <button class="chip" data-filter="方法" aria-pressed="false">方法笔记</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索案例</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或标签…" autocomplete="off">
+        </div>
+      </div>
+      <div class="cards" id="workList">
+        <article class="card" data-cat="文旅" data-key="古镇夜游 节庆 话题传播">
+          <div class="thumb"><img src="https://picsum.photos/seed/ancient-town/640/400" alt="文旅古镇夜游活动现场的灯光与人群" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">文旅</span>
+            <h3>川西古镇夜游季：用一条人物线串起十场活动</h3>
+            <p>以本地手艺人为叙事主角，把夜游节庆做成连续剧式内容，带动淡季客流回升。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" aria-pressed="false">♥ 点赞 <span class="count">128</span></button>
+              <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="消费" data-key="新茶饮 开业 城市联名 达人">
+          <div class="thumb"><img src="https://picsum.photos/seed/tea-brand/640/400" alt="新茶饮品牌门店开业现场陈列" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">消费品牌</span>
+            <h3>新茶饮门店落地：开业三周的内容节奏表</h3>
+            <p>预热、爆发、留存三段式排期，让门店开业热度从单个商圈扩散到整座城市。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" aria-pressed="false">♥ 点赞 <span class="count">96</span></button>
+              <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="科技" data-key="工业软件 发布会 技术传播 B端">
+          <div class="thumb"><img src="https://picsum.photos/seed/tech-launch/640/400" alt="科技企业发布会现场的大屏与听众" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">科技企业</span>
+            <h3>工业软件发布会：把技术词翻译成客户听得懂的话</h3>
+            <p>围绕客户真实痛点重构演示逻辑，会后线索量较上一届提升明显。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" aria-pressed="false">♥ 点赞 <span class="count">74</span></button>
+              <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="方法" data-key="选题 复盘 内容日历 主线">
+          <div class="thumb"><img src="https://picsum.photos/seed/notes-desk/640/400" alt="桌面上的选题笔记与内容日历草稿" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">方法笔记</span>
+            <h3>内容日历别写太满：给偶尔的“计划外”留位置</h3>
+            <p>热点不会提前预约，成熟的内容体系需要预留弹性和临场判断的空间。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" aria-pressed="false">♥ 点赞 <span class="count">152</span></button>
+              <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="文旅" data-key="城市漫步 短视频 街区 记录">
+          <div class="thumb"><img src="https://picsum.photos/seed/city-walk/640/400" alt="城市老街区中拍摄短视频的场景" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">文旅</span>
+            <h3>城市漫步短片：用三条街讲清一座城的性格</h3>
+            <p>放弃航拍大场面，转向街角小店与居民日常，评论区自发补充了许多本地记忆。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" aria-pressed="false">♥ 点赞 <span class="count">210</span></button>
+              <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="消费" data-key="国货 品牌焕新 视觉 故事">
+          <div class="thumb"><img src="https://picsum.photos/seed/rebrand/640/400" alt="品牌视觉焕新方案的物料陈列" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">消费品牌</span>
+            <h3>老牌国货焕新：先讲清楚“为什么变”，再谈好不好看</h3>
+            <p>把品牌升级的理由写成一封公开信，评论区成为最有价值的用户调研现场。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" aria-pressed="false">♥ 点赞 <span class="count">88</span></button>
+              <button class="mini-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的案例，换个关键词试试，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>合作流程</h2>
+        <p>四步走完一个传播周期，每一步都有明确的交付物与确认节点，避免返工与信息差。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>传播诊断</h3>
+          <p>用一到两次深聊了解品牌现状、目标人群与竞争环境，输出一页式诊断结论。</p>
+        </div>
+        <div class="step">
+          <h3>策略与排期</h3>
+          <p>确定主话题、渠道组合与预算分配，形成可执行的季度内容日历。</p>
+        </div>
+        <div class="step">
+          <h3>内容生产</h3>
+          <p>脚本、拍摄、成片与图文并行推进，关键节点提前确认，保持风格统一。</p>
+        </div>
+        <div class="step">
+          <h3>投放与复盘</h3>
+          <p>分渠道投放并实时调整，周期结束后提供数据复盘与下一轮优化建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>以下是合作前被问得最多的几个问题，若仍有疑问，欢迎直接联系咨询。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button aria-expanded="false" aria-controls="faq1">传媒李蓉蓉团队适合什么规模的企业？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="panel" id="faq1"><p>从刚完成产品验证的初创团队到区域连锁品牌都合适。团队会根据预算配置服务模块，小预算聚焦单一渠道打透，大预算则做线上线下联动的整合传播。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false" aria-controls="faq2">只做内容策划，不负责投放可以吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="panel" id="faq2"><p>可以。内容策略与媒介投放是独立模块，客户既可以把策划案带回去自行执行，也可以交给传媒李蓉蓉团队一并落地，两种方式都能获得完整的执行说明文档。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false" aria-controls="faq3">异地合作如何保证沟通效率？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="panel" id="faq3"><p>远程项目采用固定节奏的线上例会加文档同步，拍摄与活动类项目会提前安排现场踏勘。团队服务范围覆盖四川及全国多地，异地执行已有成熟流程。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false" aria-controls="faq4">一个传播项目的周期一般多久？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="panel" id="faq4"><p>单条短视频项目通常两到三周，季度内容托管按月循环推进，整合传播全案依据活动节点安排，一般需要六到十周完成从策划到落地的全过程。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false" aria-controls="faq5">如何评估传播效果？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="panel" id="faq5"><p>除了曝光与互动数据，团队更关注搜索增量、内容二次传播率与线索质量这三项指标，并在复盘报告中给出归因分析，而不是只堆砌好看的数字。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>聊聊你的传播难题</h2>
+          <p>无论是新品上市、节庆活动还是长期内容托管，先做一次免费的传播诊断，再决定是否合作。传媒李蓉蓉团队会在两个工作日内给出初步建议。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="mailto:hello@lirongrong.example">发送需求邮件</a>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><strong>邮箱：</strong>hello@lirongrong.example</li>
+          <li><strong>办公地：</strong>四川成都 · 锦江区</li>
+          <li><strong>服务范围：</strong>西南及全国主要城市</li>
+          <li><strong>回应时间：</strong>工作日 09:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>传媒李蓉蓉</h3>
+        <p>专注内容策划、品牌传播与媒体资源整合的独立传媒团队，用扎实的新闻功底为品牌讲好每一个故事。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#about">关于蓉蓉</a></li>
+          <li><a href="#services">服务项目</a></li>
+          <li><a href="#work">案例动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务关键词</h3>
+        <ul>
+          <li><a href="#services">传媒策划</a></li>
+          <li><a href="#services">内容营销</a></li>
+          <li><a href="#services">品牌传播</a></li>
+          <li><a href="#services">活动执行</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 传媒李蓉蓉 · 保留所有权利</span>
+      <span>成都 · 内容策划与整合传播</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var panel = document.getElementById('mobilePanel');
+  toggle.addEventListener('click', function(){
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    panel.classList.toggle('open', !open);
+  });
+  panel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      toggle.setAttribute('aria-expanded','false');
+      panel.classList.remove('open');
+    }
+  });
+
+  /* 高亮当前锚点 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var sections = links.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workList .card'));
+  var empty = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = currentCat === 'all' || cat === currentCat;
+      var kwOk = kw === '' || text.indexOf(kw) > -1 || key.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10) || 0;
+      span.textContent = on ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.classList.toggle('liked', !on);
+      showToast(!on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.classList.toggle('saved', !on);
+      btn.innerHTML = (!on ? '★' : '☆') + ' 收藏';
+      showToast(!on ? '已加入收藏列表' : '已从收藏列表移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      var panelEl = document.getElementById(btn.getAttribute('aria-controls'));
+      btn.setAttribute('aria-expanded', String(!open));
+      panelEl.style.maxHeight = open ? '0px' : panelEl.scrollHeight + 'px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
